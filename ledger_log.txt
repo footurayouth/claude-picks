@@ -12,3 +12,5 @@
 --- run 2026-12-09 05:58 UTC: processed 2 session(s), last 2026-12-08, equity 108,991.88
 --- run 2026-12-10 09:51 UTC: processed 1 session(s), last 2026-12-09, equity 108,393.76
 --- run 2026-12-11 10:59 UTC: processed 1 session(s), last 2026-12-10, equity 107,971.43
+data missing on 2026-12-16 for ['GILD', 'LLY', 'COST', 'SMH', 'PG', 'WMT']: stopping, will retry next run
+--- run 2026-12-17 01:51 UTC: processed 3 session(s), last 2026-12-15, equity 106,053.83
