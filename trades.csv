@@ -13,3 +13,4 @@ date,ticker,side,shares,price,why,commission,pnl
 2026-12-14,COST,SELL,11,1038.4400,stop,1.32,-614.14
 2026-12-15,GILD,DIV,64,0.8200,dividends,0,44.61
 2026-12-15,GILD,SELL,64,154.7675,stop,1.29,-812.2
+2026-12-16,WMT,SELL,128,118.8814,stop,1.44,-1015.33
